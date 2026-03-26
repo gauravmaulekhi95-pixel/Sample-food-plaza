@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience authentic Indian cuisine at Food Plaza, Mussoorie's premier dining destination. Enjoy our famous Butter Chicken, Mutton Biryani, and more. Book your table today!">
+    <meta name="keywords" content="Indian restaurant Mussoorie, best food in Mussoorie, fine dining Uttarakhand, Butter Chicken, Mutton Biryani, Food Plaza reservations, Library Chowk Mall Road">
+    <meta name="author" content="Food Plaza">
+    <title>Food Plaza | Premium Indian Restaurant in Mussoorie</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Luxury Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h2 class="loader-logo">Food<span>Plaza</span></h2>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Food<span>Plaza</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Taste the Extraordinary</h1>
+            <p>Elevating the art of gastronomy with locally sourced ingredients and global inspirations.</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+        <a href="#menu" class="scroll-indicator" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2 class="section-title">Culinary Masterpieces</h2>
+        
+        <!-- Menu Filters -->
+        <div class="menu-filters reveal">
+            <button class="filter-btn active" data-filter="all">All Dishes</button>
+            <button class="filter-btn" data-filter="mains">Main Course</button>
+            <button class="filter-btn" data-filter="breads">Breads & Sides</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Menu Item 1 -->
+            <div class="menu-card" data-category="mains">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Authentic Classic Butter Chicken dish at Food Plaza Mussoorie" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Classic Butter Chicken</h3>
+                    <p>Tender chicken tikka simmered in a rich, creamy tomato and cashew nut gravy, flavored with fenugreek.</p>
+                    <div class="price">₹450</div>
+                </div>
+            </div>
+            <!-- Menu Item 2 -->
+            <div class="menu-card" data-category="mains">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smoky Paneer Tikka Masala" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Paneer Tikka Masala</h3>
+                    <p>Smoky cottage cheese cubes cooked in a spiced onion-tomato gravy with mixed bell peppers.</p>
+                    <div class="price">₹320</div>
+                </div>
+            </div>
+            <!-- Menu Item 3 -->
+            <div class="menu-card" data-category="breads">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Garlic Naan Bread" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Garlic Butter Naan</h3>
+                    <p>Freshly baked tandoori flatbread, brushed with melted butter and topped with roasted garlic and coriander.</p>
+                    <div class="price">₹60</div>
+                </div>
+            </div>
+            <!-- Menu Item 4 -->
+            <div class="menu-card" data-category="mains">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hyderabadi Mutton Biryani rice dish" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Hyderabadi Mutton Biryani</h3>
+                    <p>Aromatic basmati rice slowly cooked with succulent pieces of marinated mutton, saffron, and whole spices.</p>
+                    <div class="price">₹550</div>
+                </div>
+            </div>
+            <!-- Menu Item 5 -->
+            <div class="menu-card" data-category="mains">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Signature Dal Makhani" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Signature Dal Makhani</h3>
+                    <p>Black lentils and kidney beans slow-cooked overnight with fresh cream and aromatic spices.</p>
+                    <div class="price">₹280</div>
+                </div>
+            </div>
+            <!-- Menu Item 6 -->
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hot Gulab Jamun dessert" class="menu-img">
+                </div>
+                <div class="menu-content">
+                    <h3>Hot Gulab Jamun</h3>
+                    <p>Deep-fried milk dumplings soaked in a warm, fragrant cardamom and saffron sugar syrup.</p>
+                    <div class="price">₹150</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Our Story</h2>
+                <h3>A Heritage of Culinary Excellence</h3>
+                <p>Founded in 2010, Food Plaza emerged from a passion for bringing authentic, world-class flavors to our city. We believe that dining is not just about eating; it's a holistic experience that engages all the senses.</p>
+                <p>Our award-winning head chef curates every plate with precision, sourcing only the highest quality, sustainable ingredients from local farmers. Step inside and let our sophisticated ambiance, impeccable service, and masterfully crafted dishes transport you.</p>
+                <a href="#contact" class="btn" style="margin-top: 1rem;">Reserve a Table</a>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxurious fine dining interior seating area at Food Plaza restaurant in Uttarakhand">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info reveal">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="info-text">
+                        <h4>Location</h4>
+                        <p>Mall Road, Library Chowk<br>Mussoorie, Uttarakhand 248179</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="info-text">
+                        <h4>Reservations</h4>
+                        <p>+91 98765 43210<br>Mon-Sun: 11:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div class="info-text">
+                        <h4>Email Us</h4>
+                        <p>reservations@foodplaza.com<br>info@foodplaza.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" action="contact.php" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <select class="form-control" name="party_size" required style="cursor: pointer; appearance: auto;">
+                        <option value="" disabled selected>Select Party Size</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5+">5+ People</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" name="message" placeholder="Special Requests or Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Send Message</button>
+            </form>
+        </div>
+
+        <!-- Location Map Placeholder -->
+        <div class="map-container reveal">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110191.13968652438!2d78.0125215!3d30.4549467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3908bbbfb0eaaaaa%3A0x7d287bc6eab558e6!2sMussoorie%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+        </div>
+        <p>&copy; 2026 Food Plaza. All Rights Reserved. Designed for premium dining.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
